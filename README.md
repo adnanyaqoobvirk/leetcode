@@ -102,6 +102,7 @@ Leetcode solutions
 | [0422-valid-word-square](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0422-valid-word-square/) | Easy |
 | [0486-predict-the-winner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0487-max-consecutive-ones-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0487-max-consecutive-ones-ii/) | Medium |
+| [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
 | [0755-pour-water](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0755-pour-water/) | Medium |
@@ -204,6 +205,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0422-valid-word-square](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0422-valid-word-square/) | Easy |
+| [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
@@ -246,6 +248,7 @@ Leetcode solutions
 | [0249-group-shifted-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0249-group-shifted-strings/) | Medium |
 | [0266-palindrome-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0266-palindrome-permutation/) | Easy |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
+| [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
 | [0760-find-anagram-mappings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0760-find-anagram-mappings/) | Easy |
 | [0874-walking-robot-simulation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0874-walking-robot-simulation/) | Medium |
