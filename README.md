@@ -97,6 +97,7 @@ Leetcode solutions
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0163-missing-ranges](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0163-missing-ranges/) | Easy |
 | [0249-group-shifted-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0249-group-shifted-strings/) | Medium |
+| [0252-meeting-rooms](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0252-meeting-rooms/) | Easy |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
@@ -373,6 +374,7 @@ Leetcode solutions
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0252-meeting-rooms](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0252-meeting-rooms/) | Easy |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
@@ -529,4 +531,8 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0252-meeting-rooms](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0252-meeting-rooms/) | Easy |
 <!---LeetCode Topics End-->
