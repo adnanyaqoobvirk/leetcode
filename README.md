@@ -12,6 +12,7 @@ Leetcode solutions
 | [0249-group-shifted-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0249-group-shifted-strings/) | Medium |
 | [0266-palindrome-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0266-palindrome-permutation/) | Easy |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
+| [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
@@ -54,6 +55,7 @@ Leetcode solutions
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -74,6 +76,7 @@ Leetcode solutions
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0486-predict-the-winner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 ## Simulation
