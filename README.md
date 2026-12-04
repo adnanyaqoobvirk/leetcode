@@ -525,6 +525,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0061-rotate-list/) | Medium |
+| [0708-insert-into-a-sorted-circular-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0708-insert-into-a-sorted-circular-linked-list/) | Medium |
 | [1474-delete-n-nodes-after-m-nodes-of-a-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1474-delete-n-nodes-after-m-nodes-of-a-linked-list/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
