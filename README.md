@@ -142,6 +142,7 @@ Leetcode solutions
 | [1406-stone-game-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1406-stone-game-iii/) | Hard |
 | [1426-counting-elements](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1426-counting-elements/) | Easy |
 | [1427-perform-string-shifts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1427-perform-string-shifts/) | Easy |
+| [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 | [1452-people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1452-people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
@@ -285,6 +286,7 @@ Leetcode solutions
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
 | [1426-counting-elements](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1426-counting-elements/) | Easy |
+| [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 | [1452-people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1452-people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1980-find-unique-binary-string/) | Medium |
@@ -390,6 +392,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
+| [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 | [1622-fancy-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1622-fancy-sequence/) | Hard |
 | [2069-walking-robot-simulation-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2069-walking-robot-simulation-ii/) | Medium |
 ## Segment Tree
@@ -482,6 +485,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
+| [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -584,4 +588,5 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
+| [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 <!---LeetCode Topics End-->
