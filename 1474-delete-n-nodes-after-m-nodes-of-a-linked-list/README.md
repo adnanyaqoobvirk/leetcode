@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/">1474. Delete N Nodes After M Nodes of a Linked List</a></h2><h3>Easy</h3><hr><div><p>You are given the <code>head</code> of a linked list and two integers <code>m</code> and <code>n</code>.</p>
+<h2><a href="https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list">1474. Delete N Nodes After M Nodes of a Linked List</a></h2><h3>Easy</h3><hr><p>You are given the <code>head</code> of a linked list and two integers <code>m</code> and <code>n</code>.</p>
 
 <p>Traverse the linked list and remove some nodes in the following way:</p>
 
@@ -13,8 +13,9 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/06/sample_1_1848.png" style="width: 600px; height: 95px;">
-<pre><strong>Input:</strong> head = [1,2,3,4,5,6,7,8,9,10,11,12,13], m = 2, n = 3
+<img alt="" src="https://assets.leetcode.com/uploads/2020/06/06/sample_1_1848.png" style="width: 600px; height: 95px;" />
+<pre>
+<strong>Input:</strong> head = [1,2,3,4,5,6,7,8,9,10,11,12,13], m = 2, n = 3
 <strong>Output:</strong> [1,2,6,7,11,12]
 <strong>Explanation:</strong> Keep the first (m = 2) nodes starting from the head of the linked List  (1 -&gt;2) show in black nodes.
 Delete the next (n = 3) nodes (3 -&gt; 4 -&gt; 5) show in read nodes.
@@ -23,8 +24,9 @@ Head of the linked list after removing nodes is returned.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/06/sample_2_1848.png" style="width: 600px; height: 123px;">
-<pre><strong>Input:</strong> head = [1,2,3,4,5,6,7,8,9,10,11], m = 1, n = 3
+<img alt="" src="https://assets.leetcode.com/uploads/2020/06/06/sample_2_1848.png" style="width: 600px; height: 123px;" />
+<pre>
+<strong>Input:</strong> head = [1,2,3,4,5,6,7,8,9,10,11], m = 1, n = 3
 <strong>Output:</strong> [1,5,9]
 <strong>Explanation:</strong> Head of linked list after removing nodes is returned.
 </pre>
@@ -40,4 +42,3 @@ Head of the linked list after removing nodes is returned.
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> Could you solve this problem by modifying the list in-place?</p>
-</div>
