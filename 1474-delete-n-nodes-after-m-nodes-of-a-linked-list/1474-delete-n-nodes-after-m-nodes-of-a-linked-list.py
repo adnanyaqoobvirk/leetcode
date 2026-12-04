@@ -4,19 +4,19 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def deleteNodes(self, head: ListNode, m: int, n: int) -> ListNode:
-        i = j = 0
-        curr = prev = head
+    def deleteNodes(self, head: ListNode | None, m: int, n: int) -> ListNode | None:
+        sentinal = ListNode(next = head)
+        prev = sentinal
+        curr = head
         while curr:
-            if i == m:
-                if j < n:
-                    j += 1
+            for _ in range(m):
+                if curr:
+                    prev = curr
                     curr = curr.next
-                    continue
-                else:
-                    prev.next = curr
-                    i = j = 0
-            i += 1
-            prev, curr = curr, curr.next
-        prev.next = None
-        return head
+
+            for _ in range(n):
+                if curr:
+                    curr = curr.next
+            
+            prev.next = curr
+        return sentinal.next
