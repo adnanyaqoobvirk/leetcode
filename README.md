@@ -319,6 +319,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0048-rotate-image/) | Medium |
+| [0369-plus-one-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0369-plus-one-linked-list/) | Medium |
 | [0396-rotate-function](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0396-rotate-function/) | Medium |
 | [0486-predict-the-winner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0772-basic-calculator-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0772-basic-calculator-iii/) | Hard |
@@ -525,6 +526,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0061-rotate-list/) | Medium |
+| [0369-plus-one-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0369-plus-one-linked-list/) | Medium |
 | [0708-insert-into-a-sorted-circular-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0708-insert-into-a-sorted-circular-linked-list/) | Medium |
 | [1474-delete-n-nodes-after-m-nodes-of-a-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1474-delete-n-nodes-after-m-nodes-of-a-linked-list/) | Easy |
 ## Number Theory
