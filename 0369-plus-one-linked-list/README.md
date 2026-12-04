@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/plus-one-linked-list/">369. Plus One Linked List</a></h2><h3>Medium</h3><hr><div><p>Given a non-negative integer represented as a linked list of digits, <em>plus one to the integer</em>.</p>
+<h2><a href="https://leetcode.com/problems/plus-one-linked-list">369. Plus One Linked List</a></h2><h3>Medium</h3><hr><p>Given a non-negative integer represented as a linked list of digits, <em>plus one to the integer</em>.</p>
 
 <p>The digits are stored such that the most significant digit is at the <code>head</code> of the list.</p>
 
@@ -18,4 +18,3 @@
 	<li><code>0 &lt;= Node.val &lt;= 9</code></li>
 	<li>The number represented by the linked list does not contain leading zeros except for the zero itself.&nbsp;</li>
 </ul>
-</div>
