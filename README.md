@@ -47,6 +47,7 @@ Leetcode solutions
 | [3120-count-the-number-of-special-characters-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3474-lexicographically-smallest-generated-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -448,6 +449,7 @@ Leetcode solutions
 | [1861-rotating-the-box](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1861-rotating-the-box/) | Medium |
 | [2540-minimum-common-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2540-minimum-common-value/) | Easy |
 | [3643-flip-square-submatrix-vertically](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
