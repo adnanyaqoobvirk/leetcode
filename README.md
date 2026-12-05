@@ -472,6 +472,7 @@ Leetcode solutions
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -501,6 +502,7 @@ Leetcode solutions
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
@@ -606,11 +608,13 @@ Leetcode solutions
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 <!---LeetCode Topics End-->
