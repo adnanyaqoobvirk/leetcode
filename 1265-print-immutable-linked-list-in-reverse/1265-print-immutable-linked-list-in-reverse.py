@@ -7,18 +7,11 @@
 #     def getNext(self) -> 'ImmutableListNode': # return the next node.
 
 class Solution:
-    def printLinkedListInReverse(self, head: 'ImmutableListNode', tail: 'ImmutableListNode' = None) -> None:
-        if not head:
-            return 
-        
-        if head == tail:
-            head.printValue()
-            return
-            
-        slow = fast = head
-        while fast and fast.getNext() and fast != tail and fast.getNext() != tail:
-            slow = slow.getNext()
-            fast = fast.getNext().getNext()
-
-        self.printLinkedListInReverse(slow.getNext(), tail)
-        self.printLinkedListInReverse(head, slow)
+    def printLinkedListInReverse(self, head: 'ImmutableListNode') -> None:
+        end = None
+        while end is not head:
+            curr = head
+            while curr.next is not end:
+                curr = curr.next
+            curr.printValue()
+            end = curr
