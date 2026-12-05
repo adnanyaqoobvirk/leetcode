@@ -47,6 +47,7 @@ Leetcode solutions
 | [3120-count-the-number-of-special-characters-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3474-lexicographically-smallest-generated-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -63,6 +64,7 @@ Leetcode solutions
 | [0772-basic-calculator-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0772-basic-calculator-iii/) | Hard |
 | [1265-print-immutable-linked-list-in-reverse](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1265-print-immutable-linked-list-in-reverse/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +105,7 @@ Leetcode solutions
 | [2075-decode-the-slanted-ciphertext](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 ## Array
 | Problem Name | Difficulty |
