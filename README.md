@@ -472,6 +472,7 @@ Leetcode solutions
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
@@ -499,6 +500,7 @@ Leetcode solutions
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -599,4 +601,12 @@ Leetcode solutions
 | ------- | ------- |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
 | [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 <!---LeetCode Topics End-->
