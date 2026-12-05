@@ -61,6 +61,7 @@ Leetcode solutions
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
 | [0772-basic-calculator-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0772-basic-calculator-iii/) | Hard |
+| [1265-print-immutable-linked-list-in-reverse](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1265-print-immutable-linked-list-in-reverse/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -85,6 +86,7 @@ Leetcode solutions
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0486-predict-the-winner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0772-basic-calculator-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0772-basic-calculator-iii/) | Hard |
+| [1265-print-immutable-linked-list-in-reverse](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1265-print-immutable-linked-list-in-reverse/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -445,6 +447,7 @@ Leetcode solutions
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0723-candy-crush](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0723-candy-crush/) | Medium |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
+| [1265-print-immutable-linked-list-in-reverse](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1265-print-immutable-linked-list-in-reverse/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1861-rotating-the-box](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1861-rotating-the-box/) | Medium |
 | [2540-minimum-common-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2540-minimum-common-value/) | Easy |
@@ -530,6 +533,7 @@ Leetcode solutions
 | [0061-rotate-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0061-rotate-list/) | Medium |
 | [0369-plus-one-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0369-plus-one-linked-list/) | Medium |
 | [0708-insert-into-a-sorted-circular-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0708-insert-into-a-sorted-circular-linked-list/) | Medium |
+| [1265-print-immutable-linked-list-in-reverse](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1265-print-immutable-linked-list-in-reverse/) | Medium |
 | [1474-delete-n-nodes-after-m-nodes-of-a-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1474-delete-n-nodes-after-m-nodes-of-a-linked-list/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
