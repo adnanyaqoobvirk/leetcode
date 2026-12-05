@@ -473,6 +473,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
@@ -501,6 +502,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -605,8 +607,10 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 <!---LeetCode Topics End-->
