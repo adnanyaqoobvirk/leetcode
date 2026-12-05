@@ -8,10 +8,11 @@
 
 class Solution:
     def printLinkedListInReverse(self, head: 'ImmutableListNode') -> None:
-        end = None
-        while end is not head:
-            curr = head
-            while curr.next is not end:
-                curr = curr.next
-            curr.printValue()
-            end = curr
+        nodes = []
+        curr = head
+        while curr:
+            nodes.append(curr)
+            curr = curr.next
+        
+        for node in reversed(nodes):
+            node.printValue()
