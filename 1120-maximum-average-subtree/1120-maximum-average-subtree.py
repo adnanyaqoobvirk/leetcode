@@ -5,20 +5,23 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def maximumAverageSubtree(self, root: Optional[TreeNode]) -> float:
-        def helper(curr: Optional[TreeNode]) -> Tuple[int, int]:
+    def maximumAverageSubtree(self, root: TreeNode | None) -> float:
+        def helper(curr: TreeNode | None) -> Tuple[int, int]:
             if not curr:
                 return 0, 0
             
-            left_sum, left_cnt = helper(curr.left)
-            right_sum, right_cnt = helper(curr.right)
+            left_sum, left_count = helper(curr.left)
+            right_sum, right_count = helper(curr.right)
+
+            curr_sum = curr.val + left_sum + right_sum
+            curr_count = left_count + right_count + 1
+            curr_avg = curr_sum / curr_count
             
-            curr_sum, curr_cnt = curr.val + left_sum + right_sum, left_cnt + right_cnt + 1
-            
-            self.avg = max(self.avg, curr_sum / curr_cnt)
-            
-            return curr_sum, curr_cnt
+            nonlocal max_avg
+            max_avg = max(max_avg, curr_avg)
+
+            return curr_sum, curr_count
         
-        self.avg = 0
+        max_avg = 0
         helper(root)
-        return self.avg
+        return max_avg
