@@ -279,6 +279,7 @@ Leetcode solutions
 | [0249-group-shifted-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0249-group-shifted-strings/) | Medium |
 | [0266-palindrome-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0266-palindrome-permutation/) | Easy |
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
@@ -412,6 +413,7 @@ Leetcode solutions
 | [0252-meeting-rooms](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0252-meeting-rooms/) | Easy |
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -477,6 +479,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
@@ -510,6 +513,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
@@ -518,6 +522,7 @@ Leetcode solutions
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
@@ -619,6 +624,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
