@@ -358,6 +358,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1201-ugly-number-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
@@ -478,6 +479,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
+| [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
@@ -512,6 +514,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
+| [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
@@ -623,6 +626,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
+| [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
@@ -636,4 +640,8 @@ Leetcode solutions
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 <!---LeetCode Topics End-->
