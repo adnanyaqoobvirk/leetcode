@@ -6,42 +6,51 @@
 #         self.right = right
 class Solution:
     def boundaryOfBinaryTree(self, root: Optional[TreeNode]) -> List[int]:
-        ans = [root.val]
+        if not root.left and not root.right:
+            return [root.val]
+
+        res = [root.val]
+
+        if root.left:
+            stack = [root.left]
+            while stack:
+                curr = stack.pop()
+
+                if curr.right:
+                    stack.append(curr.right)
+                if curr.left:
+                    stack.append(curr.left)
+                if not curr.left and not curr.right:
+                    break
+                else:
+                    res.append(curr.val)
         
-        curr = root.left
-        while curr:
-            if curr.left or curr.right:
-                ans.append(curr.val)
-            if curr.left:
-                curr = curr.left
-            else:
-                curr = curr.right
-            
-        stack = [root.right, root.left]
+        stack = [root]
         while stack:
             curr = stack.pop()
-            
-            if not curr:
-                continue
-            
+
             if not curr.left and not curr.right:
-                ans.append(curr.val)
-            else:
-                stack.append(curr.right)
-                stack.append(curr.left)
-        
-        curr = root.right
-        right_boundry = []
-        while curr:
-            if curr.left or curr.right:
-                right_boundry.append(curr.val)
+                res.append(curr.val)
+
             if curr.right:
-                curr = curr.right
-            else:
-                curr = curr.left
-            
-        while right_boundry:
-            ans.append(right_boundry.pop())
-        
-        return ans
-        
+                stack.append(curr.right)
+            if curr.left:
+                stack.append(curr.left)
+
+        if root.right:
+            tmp = []
+            stack = [root.right]
+            while stack:
+                curr = stack.pop()
+
+                if curr.left:
+                    stack.append(curr.left)
+                if curr.right:
+                    stack.append(curr.right)
+                if not curr.left and not curr.right:
+                    break
+                else:
+                    tmp.append(curr.val)
+            res.extend(tmp[::-1])
+
+        return res
