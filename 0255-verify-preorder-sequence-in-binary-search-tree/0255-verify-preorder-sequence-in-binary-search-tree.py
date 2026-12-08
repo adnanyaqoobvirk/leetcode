@@ -1,10 +1,14 @@
 class Solution:
-    def verifyPreorder(self, preorder: List[int]) -> bool:
-        stack, minlimit = [], -inf
-        for v in preorder:
-            while stack and stack[-1] < v:
-                minlimit = stack.pop()
-            if v <= minlimit:
+    def verifyPreorder(self, preorder: list[int]) -> bool:
+        stack = []
+        minLimit = -inf
+
+        for num in preorder:
+            while stack and stack[-1] < num:
+                minLimit = stack.pop()
+            
+            if num <= minLimit:
                 return False
-            stack.append(v)
+            
+            stack.append(num)
         return True
