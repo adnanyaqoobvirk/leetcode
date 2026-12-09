@@ -5,32 +5,22 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def largestBSTSubtree(self, root: Optional[TreeNode]) -> int:
-        def recurse(curr: Optional[TreeNode]) -> Tuple[int, int, bool, int]:
-            if not curr.left and not curr.right:
-                return curr.val, curr.val, True, 1
-            elif not curr.left:
-                rmin, rmax, rvalid, rcount = recurse(curr.right)
-                if rvalid and curr.val < rmin:
-                    return curr.val, rmax, True, rcount + 1
-                else:
-                    return inf, -inf, False, 1
-            elif not curr.right:
-                lmin, lmax, lvalid, lcount = recurse(curr.left)
-                if lvalid and lmax < curr.val:
-                    return lmin, curr.val, True, lcount + 1
-                else:
-                    return inf, -inf, False, 1
-            else:
-                lmin, lmax, lvalid, lcount = recurse(curr.left)
-                rmin, rmax, rvalid, rcount = recurse(curr.right)
+    def largestBSTSubtree(self, root: TreeNode | None) -> int:
+        def helper(curr: TreeNode | Non) -> Tuple[int, int, float]:
+            if not curr:
+                return [inf, -inf, 0]
 
-                if lvalid and rvalid and lmax < curr.val < rmin:
-                    return lmin, rmax, True, lcount + rcount + 1
-                else:
-                    return inf, -inf, False, max(lcount, rcount)
-        if not root:
-            return 0
-        _, _, _, res = recurse(root)
-        return res
-            
+            left_min, left_max, left_size = helper(curr.left)
+            right_min, right_max, right_size = helper(curr.right)
+        
+            if left_max < curr.val and right_min > curr.val:
+                curr_size = 1 + left_size + right_size
+                nonlocal max_size
+                max_size = max(max_size, curr_size)
+                return [min(left_min, curr.val), max(right_max, curr.val), curr_size]
+            else:
+                return [-inf, inf, -inf]
+        
+        max_size = 0
+        helper(root)
+        return max_size
