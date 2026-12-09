@@ -217,6 +217,7 @@ Leetcode solutions
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0396-rotate-function](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0396-rotate-function/) | Medium |
 | [0486-predict-the-winner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0487-max-consecutive-ones-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0487-max-consecutive-ones-ii/) | Medium |
@@ -495,6 +496,7 @@ Leetcode solutions
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
+| [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
@@ -533,6 +535,7 @@ Leetcode solutions
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
+| [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
@@ -647,6 +650,7 @@ Leetcode solutions
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
+| [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
@@ -657,6 +661,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 ## Binary Search Tree
@@ -664,6 +669,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
+| [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
