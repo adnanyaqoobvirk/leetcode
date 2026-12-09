@@ -5,36 +5,20 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def closestKValues(self, root: Optional[TreeNode], target: float, k: int) -> List[int]:
-        inorder, stack, left, diff = [], [], None, inf
-        while stack or root:
+    def closestKValues(self, root: TreeNode | None, target: float, k: int) -> list[int]:
+        q = deque()
+        stack = []
+        while root or stack:
             if root:
                 stack.append(root)
                 root = root.left
             else:
-                root = stack.pop()
-                inorder.append(root.val)
-                curr_diff = abs(root.val - target)
-                if curr_diff < diff:
-                    left = len(inorder) - 1
-                    diff = curr_diff
-                root = root.right
-        
-        ans, right = [], left + 1
-        while k > 0:
-            if left < 0:
-                ans.append(inorder[right])
-                right += 1
-            elif right >= len(inorder):
-                ans.append(inorder[left])
-                left -= 1
-            else:
-                if abs(inorder[left] - target) < abs(inorder[right] - target):
-                    ans.append(inorder[left])
-                    left -= 1
-                else:
-                    ans.append(inorder[right])
-                    right += 1
-            k -= 1
-        return ans
-        
+                curr = stack.pop()
+                q.append(curr.val)
+                if len(q) > k:
+                    if abs(q[-1] - target) > abs(q[0] - target):
+                        q.pop()
+                        break
+                    q.popleft()
+                root = curr.right
+        return list(q)
