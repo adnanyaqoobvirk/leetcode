@@ -61,6 +61,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
+| [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
 | [0772-basic-calculator-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0772-basic-calculator-iii/) | Hard |
@@ -405,6 +406,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
+| [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
@@ -464,6 +466,7 @@ Leetcode solutions
 | [0161-one-edit-distance](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0161-one-edit-distance/) | Medium |
 | [0186-reverse-words-in-a-string-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0186-reverse-words-in-a-string-ii/) | Medium |
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
+| [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0723-candy-crush](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0723-candy-crush/) | Medium |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
@@ -494,6 +497,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
+| [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
@@ -533,6 +537,7 @@ Leetcode solutions
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
+| [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
@@ -648,6 +653,7 @@ Leetcode solutions
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
+| [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
@@ -669,6 +675,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
+| [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
 ## Eulerian Circuit
