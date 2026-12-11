@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/find-root-of-n-ary-tree/">1506. Find Root of N-Ary Tree</a></h2><h3>Medium</h3><hr><div><p>You are given all the nodes of an <strong><a href="https://leetcode.com/explore/learn/card/n-ary-tree/">N-ary tree</a></strong> as an array of <code>Node</code> objects, where each node has a <strong>unique value</strong>.</p>
+<h2><a href="https://leetcode.com/problems/find-root-of-n-ary-tree">1506. Find Root of N-Ary Tree</a></h2><h3>Medium</h3><hr><p>You are given all the nodes of an <strong><a href="https://leetcode.com/explore/learn/card/n-ary-tree/">N-ary tree</a></strong> as an array of <code>Node</code> objects, where each node has a <strong>unique value</strong>.</p>
 
 <p>Return <em>the <strong>root</strong> of the N-ary tree</em>.</p>
 
@@ -6,7 +6,7 @@
 
 <p>An N-ary tree can be serialized as represented in its level order traversal where each group of children is separated by the <code>null</code> value (see examples).</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/11/08/sample_4_964.png" style="width: 296px; height: 241px;"></p>
+<p><img alt="" src="https://assets.leetcode.com/uploads/2019/11/08/sample_4_964.png" style="width: 296px; height: 241px;" /></p>
 
 <p>For example, the above tree is serialized as <code>[1,null,2,3,4,5,null,null,6,7,null,8,null,9,10,null,null,11,null,12,null,13,null,null,14]</code>.</p>
 
@@ -22,9 +22,10 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2018/10/12/narytreeexample.png" style="width: 100%; max-width: 300px;"></p>
+<p><img src="https://assets.leetcode.com/uploads/2018/10/12/narytreeexample.png" style="width: 100%; max-width: 300px;" /></p>
 
-<pre><strong>Input:</strong> tree = [1,null,3,2,4,null,5,6]
+<pre>
+<strong>Input:</strong> tree = [1,null,3,2,4,null,5,6]
 <strong>Output:</strong> [1,null,3,2,4,null,5,6]
 <strong>Explanation:</strong> The tree from the input data is shown above.
 The driver code creates the tree and gives findRoot the Node objects in an arbitrary order.
@@ -35,9 +36,10 @@ The input data and serialized Node(1) are the same, so the test passes.
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/11/08/sample_4_964.png" style="width: 296px; height: 241px;"></p>
+<p><img alt="" src="https://assets.leetcode.com/uploads/2019/11/08/sample_4_964.png" style="width: 296px; height: 241px;" /></p>
 
-<pre><strong>Input:</strong> tree = [1,null,2,3,4,5,null,null,6,7,null,8,null,9,10,null,null,11,null,12,null,13,null,null,14]
+<pre>
+<strong>Input:</strong> tree = [1,null,2,3,4,5,null,null,6,7,null,8,null,9,10,null,null,11,null,12,null,13,null,null,14]
 <strong>Output:</strong> [1,null,2,3,4,5,null,null,6,7,null,8,null,9,10,null,null,11,null,12,null,13,null,null,14]
 </pre>
 
@@ -55,4 +57,3 @@ The input data and serialized Node(1) are the same, so the test passes.
 <ul>
 	<li>Could you solve this problem in constant space complexity with a linear time algorithm?</li>
 </ul>
-</div>
