@@ -13,24 +13,24 @@ class Solution:
         :rtype: int
         """
 
-        def helper(curr: 'Node') -> int:
+        def helper(curr: 'Node', depth: int) -> int:
             if not curr:
-                return 0
-
-            max_height, second_max_height = 0, 0
+                return depth
+            
+            max_depth = second_max_depth = depth
             for child in curr.children:
-                child_height = helper(child)
-                if child_height > max_height:
-                    second_max_height = max_height
-                    max_height = child_height
-                elif child_height > second_max_height:
-                    second_max_height = child_height
+                max_leaf_depth = helper(child, depth + 1)
+                if max_leaf_depth > max_depth:
+                    second_max_depth = max_depth
+                    max_depth = max_leaf_depth
+                elif max_leaf_depth > second_max_depth:
+                    second_max_depth = max_leaf_depth
+            
+            nonlocal diameter
+            diameter = max(diameter, max_depth + second_max_depth - 2 * depth)
 
-            nonlocal max_diameter
-            max_diameter = max(max_diameter, max_height + second_max_height)
+            return max_depth
 
-            return max_height + 1
-        
-        max_diameter = 0
-        helper(root)
-        return max_diameter
+        diameter = 0
+        helper(root, 0)
+        return diameter
