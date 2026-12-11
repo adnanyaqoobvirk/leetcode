@@ -136,6 +136,7 @@ Leetcode solutions
 | [0486-predict-the-winner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0487-max-consecutive-ones-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0487-max-consecutive-ones-ii/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
+| [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [0723-candy-crush](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0723-candy-crush/) | Medium |
@@ -297,6 +298,7 @@ Leetcode solutions
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
+| [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
 | [0760-find-anagram-mappings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0760-find-anagram-mappings/) | Easy |
@@ -516,6 +518,7 @@ Leetcode solutions
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
+| [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [1120-maximum-average-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1120-maximum-average-subtree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -559,6 +562,7 @@ Leetcode solutions
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
+| [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [1120-maximum-average-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1120-maximum-average-subtree/) | Medium |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
@@ -569,6 +573,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
+| [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
