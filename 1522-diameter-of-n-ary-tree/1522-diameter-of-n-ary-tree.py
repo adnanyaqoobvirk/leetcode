@@ -1,28 +1,36 @@
 """
 # Definition for a Node.
 class Node:
-    def __init__(self, val=None, children=None):
+    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):
         self.val = val
         self.children = children if children is not None else []
 """
 
 class Solution:
     def diameter(self, root: 'Node') -> int:
+        """
+        :type root: 'Node'
+        :rtype: int
+        """
+
         def helper(curr: 'Node') -> int:
             if not curr:
                 return 0
-            
-            first_max = second_max = 0
+
+            max_height, second_max_height = 0, 0
             for child in curr.children:
-                h = helper(child)
-                if first_max < h:
-                    second_max, first_max = first_max, h
-                elif second_max < h:
-                    second_max = h
-            
-            self.d = max(self.d, first_max + second_max)
-            
-            return first_max + 1
-        self.d = 0
+                child_height = helper(child)
+                if child_height > max_height:
+                    second_max_height = max_height
+                    max_height = child_height
+                elif child_height > second_max_height:
+                    second_max_height = child_height
+
+            nonlocal max_diameter
+            max_diameter = max(max_diameter, max_height + second_max_height)
+
+            return max_height + 1
+        
+        max_diameter = 0
         helper(root)
-        return self.d
+        return max_diameter
