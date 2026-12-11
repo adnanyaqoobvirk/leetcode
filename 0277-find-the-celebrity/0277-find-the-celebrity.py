@@ -5,13 +5,25 @@
 class Solution:
     def findCelebrity(self, n: int) -> int:
         a = 0
-        for b in range(1, n):
-            if knows(a, b):
+        b = 1
+        while b < n:
+            ab = knows(a, b)
+            ba = knows(b, a)
+
+            if ab and not ba:
                 a = b
+                b += 1
+            elif not ab and ba:
+                b += 1
+            else:
+                a = b + 1
+                b = b + 2
+
+        if a >= n:
+            return -1
+        
         for b in range(n):
-            if a != b:
-                if not knows(b, a):
-                    return -1
-                if knows(a, b):
-                    return -1
+            if b != a and (not knows(b, a) or knows(a, b)):
+                return -1
+        
         return a
