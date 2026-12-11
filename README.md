@@ -523,6 +523,7 @@ Leetcode solutions
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1490-clone-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1490-clone-n-ary-tree/) | Medium |
 | [1506-find-root-of-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1506-find-root-of-n-ary-tree/) | Medium |
+| [1522-diameter-of-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1522-diameter-of-n-ary-tree/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -561,6 +562,7 @@ Leetcode solutions
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
 | [1490-clone-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1490-clone-n-ary-tree/) | Medium |
 | [1506-find-root-of-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1506-find-root-of-n-ary-tree/) | Medium |
+| [1522-diameter-of-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1522-diameter-of-n-ary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -685,6 +687,7 @@ Leetcode solutions
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
+| [1522-diameter-of-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1522-diameter-of-n-ary-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
