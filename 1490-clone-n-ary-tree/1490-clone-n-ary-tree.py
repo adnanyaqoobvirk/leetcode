@@ -1,7 +1,7 @@
 """
 # Definition for a Node.
 class Node:
-    def __init__(self, val=None, children=None):
+    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):
         self.val = val
         self.children = children if children is not None else []
 """
@@ -11,17 +11,9 @@ class Solution:
         if not root:
             return None
         
-        nroot = None
-        q = [(root, None)]
-        while q:
-            nq = []
-            for node, parent in q:
-                nnode = Node(node.val, [])
-                if not nroot:
-                    nroot = nnode
-                if parent:
-                    parent.children.append(nnode)
-                for child in node.children:
-                    nq.append((child, nnode))
-            q = nq
+        nroot = Node(root.val)
+        for child in root.children:
+            if child:
+                nroot.children.append(self.cloneTree(child))
+        
         return nroot
