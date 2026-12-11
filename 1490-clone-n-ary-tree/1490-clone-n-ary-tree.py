@@ -9,11 +9,27 @@ class Node:
 class Solution:
     def cloneTree(self, root: 'Node') -> 'Node':
         if not root:
-            return None
+            return root
+
+        stack = [root]
+        nodeMap = {}
+        while stack:
+            curr = stack[-1]
+
+            if curr not in nodeMap:
+                ncurr = Node(curr.val)
+
+                for child in reversed(curr.children):
+                    if child:
+                        stack.append(child)
+                        
+                nodeMap[curr] = ncurr
+            else:
+                curr = stack.pop()
+                ncurr = nodeMap[curr]
+
+                for child in curr.children:
+                    if child:
+                        ncurr.children.append(nodeMap[child])
         
-        nroot = Node(root.val)
-        for child in root.children:
-            if child:
-                nroot.children.append(self.cloneTree(child))
-        
-        return nroot
+        return nodeMap[root]
