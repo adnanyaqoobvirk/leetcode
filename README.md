@@ -395,6 +395,7 @@ Leetcode solutions
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
@@ -405,6 +406,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0277-find-the-celebrity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0277-find-the-celebrity/) | Medium |
+| [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -514,6 +516,7 @@ Leetcode solutions
 | [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
+| [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
@@ -573,6 +576,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
+| [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
