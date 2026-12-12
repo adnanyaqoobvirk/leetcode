@@ -414,6 +414,7 @@ Leetcode solutions
 | [0277-find-the-celebrity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0277-find-the-celebrity/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
+| [1136-parallel-courses](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1136-parallel-courses/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -610,6 +611,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
+| [1136-parallel-courses](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1136-parallel-courses/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Sweep Line
 | Problem Name | Difficulty |
@@ -683,6 +685,7 @@ Leetcode solutions
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1136-parallel-courses](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1136-parallel-courses/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Data Stream
 | Problem Name | Difficulty |
