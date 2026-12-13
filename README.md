@@ -14,6 +14,7 @@ Leetcode solutions
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
@@ -140,6 +141,7 @@ Leetcode solutions
 | [0486-predict-the-winner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0487-max-consecutive-ones-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0487-max-consecutive-ones-ii/) | Medium |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
@@ -260,6 +262,7 @@ Leetcode solutions
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0422-valid-word-square](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0422-valid-word-square/) | Easy |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
@@ -423,6 +426,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0277-find-the-celebrity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0277-find-the-celebrity/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
 | [1136-parallel-courses](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1136-parallel-courses/) | Medium |
@@ -439,6 +443,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
@@ -542,6 +547,7 @@ Leetcode solutions
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
@@ -604,6 +610,7 @@ Leetcode solutions
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
@@ -772,17 +779,21 @@ Leetcode solutions
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 ## Heuristic Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 ## A* Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 <!---LeetCode Topics End-->
