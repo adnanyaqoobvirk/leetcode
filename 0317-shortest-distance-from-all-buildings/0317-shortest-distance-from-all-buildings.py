@@ -14,7 +14,7 @@ class Solution(object):
                     for da, db in diff:
                         na, nb = a + da, b + db
                         
-                        if 0 <= na < m and 0 <= nb < n and grid[na][nb] <= 0 and (na, nb) not in seen:
+                        if 0 <= na < m and 0 <= nb < n and grid[na][nb] <= -counts[(na, nb)] and (na, nb) not in seen:
                             nq.append((na, nb))
                             seen.add((na, nb))
                 d += 1
