@@ -615,6 +615,7 @@ Leetcode solutions
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
+| [1197-minimum-knight-moves](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1197-minimum-knight-moves/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1236-web-crawler](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1236-web-crawler/) | Medium |
@@ -792,9 +793,15 @@ Leetcode solutions
 | ------- | ------- |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
+| [1197-minimum-knight-moves](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1197-minimum-knight-moves/) | Medium |
 ## A* Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
+| [1197-minimum-knight-moves](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1197-minimum-knight-moves/) | Medium |
+## Bidirectional Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1197-minimum-knight-moves](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1197-minimum-knight-moves/) | Medium |
 <!---LeetCode Topics End-->
