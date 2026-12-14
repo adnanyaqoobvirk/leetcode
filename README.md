@@ -133,6 +133,7 @@ Leetcode solutions
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
+| [0286-walls-and-gates](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0286-walls-and-gates/) | Medium |
 | [0305-number-of-islands-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0305-number-of-islands-ii/) | Hard |
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
@@ -260,6 +261,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0048-rotate-image/) | Medium |
+| [0286-walls-and-gates](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0286-walls-and-gates/) | Medium |
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0422-valid-word-square](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0422-valid-word-square/) | Easy |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
@@ -608,6 +610,7 @@ Leetcode solutions
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0286-walls-and-gates](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0286-walls-and-gates/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
