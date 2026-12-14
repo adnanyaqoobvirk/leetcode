@@ -16,6 +16,7 @@ Leetcode solutions
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
+| [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
@@ -321,6 +322,7 @@ Leetcode solutions
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
@@ -461,6 +463,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
+| [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 | [1622-fancy-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1622-fancy-sequence/) | Hard |
 | [2069-walking-robot-simulation-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2069-walking-robot-simulation-ii/) | Medium |
@@ -475,6 +478,7 @@ Leetcode solutions
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
@@ -580,6 +584,7 @@ Leetcode solutions
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
