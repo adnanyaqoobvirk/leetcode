@@ -11,6 +11,7 @@ Leetcode solutions
 | [0186-reverse-words-in-a-string-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0186-reverse-words-in-a-string-ii/) | Medium |
 | [0249-group-shifted-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0249-group-shifted-strings/) | Medium |
 | [0266-palindrome-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0266-palindrome-permutation/) | Easy |
+| [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
@@ -131,6 +132,7 @@ Leetcode solutions
 | [0252-meeting-rooms](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0252-meeting-rooms/) | Easy |
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
+| [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
 | [0286-walls-and-gates](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0286-walls-and-gates/) | Medium |
@@ -429,6 +431,7 @@ Leetcode solutions
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
 | [0277-find-the-celebrity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0277-find-the-celebrity/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
@@ -544,6 +547,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0250-count-univalue-subtrees](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0250-count-univalue-subtrees/) | Medium |
+| [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
@@ -612,6 +616,7 @@ Leetcode solutions
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
 | [0286-walls-and-gates](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0286-walls-and-gates/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0317-shortest-distance-from-all-buildings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0317-shortest-distance-from-all-buildings/) | Hard |
@@ -642,6 +647,7 @@ Leetcode solutions
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
 | [1136-parallel-courses](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1136-parallel-courses/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -717,6 +723,7 @@ Leetcode solutions
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
 | [1136-parallel-courses](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1136-parallel-courses/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Data Stream
