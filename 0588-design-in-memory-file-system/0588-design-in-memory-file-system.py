@@ -10,7 +10,7 @@ class FileSystem:
                 if d not in t:
                     t[d] = {}
                 t = t[d]
-        if type(t) == str:
+        if type(t) == list:
             return [d]
         else:
             return sorted(t.keys())
@@ -34,9 +34,9 @@ class FileSystem:
             
         d = sp[len(sp) - 1]
         if d not in t:
-            t[d] = content
+            t[d] = [content]
         else:
-            t[d] += content
+            t[d].append(content)
             
     def readContentFromFile(self, filePath: str) -> str:
         t = self.trie
@@ -45,7 +45,7 @@ class FileSystem:
                 if d not in t:
                     t[d] = {}
                 t = t[d]
-        return t
+        return "".join(t)
 
 
 # Your FileSystem object will be instantiated and called as such:
