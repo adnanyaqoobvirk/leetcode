@@ -85,6 +85,7 @@ Leetcode solutions
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
+| [1167-minimum-cost-to-connect-sticks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
@@ -165,6 +166,7 @@ Leetcode solutions
 | [1035-uncrossed-lines](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1035-uncrossed-lines/) | Medium |
 | [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
+| [1167-minimum-cost-to-connect-sticks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
@@ -466,6 +468,7 @@ Leetcode solutions
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
 | [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
+| [1167-minimum-cost-to-connect-sticks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 ## Design
