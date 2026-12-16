@@ -164,6 +164,7 @@ Leetcode solutions
 | [0874-walking-robot-simulation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0874-walking-robot-simulation/) | Medium |
 | [0877-stone-game](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1035-uncrossed-lines](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1035-uncrossed-lines/) | Medium |
+| [1057-campus-bikes](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1057-campus-bikes/) | Medium |
 | [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
 | [1167-minimum-cost-to-connect-sticks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
@@ -467,6 +468,7 @@ Leetcode solutions
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
+| [1057-campus-bikes](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1057-campus-bikes/) | Medium |
 | [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1167-minimum-cost-to-connect-sticks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
@@ -496,6 +498,7 @@ Leetcode solutions
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
+| [1057-campus-bikes](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1057-campus-bikes/) | Medium |
 | [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
