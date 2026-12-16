@@ -1,23 +1,20 @@
 class Solution:
     def rearrangeString(self, s: str, k: int) -> str:
-        h = [(-count, char) for char, count in Counter(s).items()]
+        if k <= 1:
+            return s
+
+        h = [(-count, c) for c, count in Counter(s).items()]
         heapify(h)
-        
-        res, q = [], []
-        while h:
-            q.append(heappop(h))
-            
-            if len(q) < k:
-                continue
-            
-            for count, char in q:
-                if count < -1:
-                    heappush(h, (count + 1, char))
-                res.append(char)
-            
-            q = []
-        
-        for _, char in q:
-            res.append(char)
-            
-        return "".join(res) if len(res) == len(s) else ""
+        q = deque()
+        res = []
+        for i in range(len(s)):
+            while q and q[0][2] + k <= i:
+                c, count, idx = q.popleft()
+                heappush(h, (count, c))
+            if not h:
+                return ""
+            count, c = heappop(h)
+            res.append(c)
+            if count < -1:
+                q.append((c, count + 1, i))
+        return "".join(res)
