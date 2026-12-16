@@ -13,6 +13,7 @@ Leetcode solutions
 | [0266-palindrome-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0266-palindrome-permutation/) | Easy |
 | [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
+| [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
@@ -82,6 +83,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
+| [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
@@ -330,6 +332,7 @@ Leetcode solutions
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
+| [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
@@ -464,6 +467,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
+| [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
@@ -494,6 +498,7 @@ Leetcode solutions
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
+| [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
 | [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
@@ -669,6 +674,7 @@ Leetcode solutions
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [2833-furthest-point-from-origin](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3085-minimum-deletions-to-make-string-k-special/) | Medium |
