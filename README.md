@@ -163,6 +163,7 @@ Leetcode solutions
 | [0874-walking-robot-simulation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0874-walking-robot-simulation/) | Medium |
 | [0877-stone-game](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1035-uncrossed-lines](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1035-uncrossed-lines/) | Medium |
+| [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -334,6 +335,7 @@ Leetcode solutions
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
 | [0760-find-anagram-mappings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0760-find-anagram-mappings/) | Easy |
 | [0874-walking-robot-simulation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0874-walking-robot-simulation/) | Medium |
+| [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1100-find-k-length-substrings-with-no-repeated-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1100-find-k-length-substrings-with-no-repeated-characters/) | Medium |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
 | [1165-single-row-keyboard](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1165-single-row-keyboard/) | Easy |
@@ -463,6 +465,7 @@ Leetcode solutions
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
+| [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 ## Design
@@ -490,6 +493,7 @@ Leetcode solutions
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
 | [0759-employee-free-time](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0759-employee-free-time/) | Hard |
+| [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1340-jump-game-v](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1340-jump-game-v/) | Hard |
