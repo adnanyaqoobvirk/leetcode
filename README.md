@@ -167,6 +167,7 @@ Leetcode solutions
 | [0877-stone-game](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1035-uncrossed-lines](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1035-uncrossed-lines/) | Medium |
 | [1057-campus-bikes](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1057-campus-bikes/) | Medium |
+| [1060-missing-element-in-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1060-missing-element-in-sorted-array/) | Medium |
 | [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
 | [1167-minimum-cost-to-connect-sticks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
@@ -426,6 +427,7 @@ Leetcode solutions
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
+| [1060-missing-element-in-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1060-missing-element-in-sorted-array/) | Medium |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1201-ugly-number-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
