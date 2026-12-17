@@ -184,6 +184,7 @@ Leetcode solutions
 | [1427-perform-string-shifts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1427-perform-string-shifts/) | Easy |
 | [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 | [1452-people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1452-people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/) | Medium |
+| [1533-find-the-index-of-the-large-integer](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1533-find-the-index-of-the-large-integer/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -431,6 +432,7 @@ Leetcode solutions
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1201-ugly-number-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
+| [1533-find-the-index-of-the-large-integer](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1533-find-the-index-of-the-large-integer/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2540-minimum-common-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2540-minimum-common-value/) | Easy |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
@@ -714,6 +716,7 @@ Leetcode solutions
 | [0277-find-the-celebrity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0277-find-the-celebrity/) | Medium |
 | [0489-robot-room-cleaner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0489-robot-room-cleaner/) | Hard |
 | [1236-web-crawler](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1236-web-crawler/) | Medium |
+| [1533-find-the-index-of-the-large-integer](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1533-find-the-index-of-the-large-integer/) | Medium |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
