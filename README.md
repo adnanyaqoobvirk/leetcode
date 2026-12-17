@@ -172,6 +172,7 @@ Leetcode solutions
 | [1167-minimum-cost-to-connect-sticks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1228-missing-number-in-arithmetic-progression](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1228-missing-number-in-arithmetic-progression/) | Easy |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
 | [1272-remove-interval](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1272-remove-interval/) | Medium |
 | [1306-jump-game-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1306-jump-game-iii/) | Medium |
@@ -397,6 +398,7 @@ Leetcode solutions
 | [0877-stone-game](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1056-confusing-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1056-confusing-number/) | Easy |
 | [1201-ugly-number-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+| [1228-missing-number-in-arithmetic-progression](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1228-missing-number-in-arithmetic-progression/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1406-stone-game-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1406-stone-game-iii/) | Hard |
 | [1427-perform-string-shifts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1427-perform-string-shifts/) | Easy |
