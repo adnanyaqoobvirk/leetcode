@@ -170,6 +170,7 @@ Leetcode solutions
 | [1060-missing-element-in-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1060-missing-element-in-sorted-array/) | Medium |
 | [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
+| [1150-check-if-a-number-is-majority-element-in-a-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1150-check-if-a-number-is-majority-element-in-a-sorted-array/) | Easy |
 | [1167-minimum-cost-to-connect-sticks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -429,6 +430,7 @@ Leetcode solutions
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
 | [1060-missing-element-in-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1060-missing-element-in-sorted-array/) | Medium |
+| [1150-check-if-a-number-is-majority-element-in-a-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1150-check-if-a-number-is-majority-element-in-a-sorted-array/) | Easy |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1201-ugly-number-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
