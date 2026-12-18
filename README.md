@@ -231,6 +231,7 @@ Leetcode solutions
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
 | [3488-closest-equal-element-queries](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3488-closest-equal-element-queries/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3546-equal-sum-grid-partition-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3548-equal-sum-grid-partition-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
@@ -274,6 +275,7 @@ Leetcode solutions
 | [3196-maximize-total-cost-of-alternating-subarrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3196-maximize-total-cost-of-alternating-subarrays/) | Medium |
 | [3225-maximum-score-from-grid-operations](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3225-maximum-score-from-grid-operations/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3660-jump-game-ix](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3660-jump-game-ix/) | Medium |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -544,6 +546,7 @@ Leetcode solutions
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
 | [3212-count-submatrices-with-equal-frequency-of-x-and-y](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3212-count-submatrices-with-equal-frequency-of-x-and-y/) | Medium |
 | [3225-maximum-score-from-grid-operations](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3225-maximum-score-from-grid-operations/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3546-equal-sum-grid-partition-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3548-equal-sum-grid-partition-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 ## Two Pointers
@@ -865,4 +868,8 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1197-minimum-knight-moves](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1197-minimum-knight-moves/) | Medium |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
