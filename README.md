@@ -176,6 +176,7 @@ Leetcode solutions
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1228-missing-number-in-arithmetic-progression](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1228-missing-number-in-arithmetic-progression/) | Easy |
+| [1231-divide-chocolate](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1231-divide-chocolate/) | Hard |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
 | [1272-remove-interval](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1272-remove-interval/) | Medium |
 | [1306-jump-game-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1306-jump-game-iii/) | Medium |
@@ -439,6 +440,7 @@ Leetcode solutions
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1201-ugly-number-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
+| [1231-divide-chocolate](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1231-divide-chocolate/) | Hard |
 | [1533-find-the-index-of-the-large-integer](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1533-find-the-index-of-the-large-integer/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2540-minimum-common-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2540-minimum-common-value/) | Easy |
