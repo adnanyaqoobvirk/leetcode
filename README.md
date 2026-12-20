@@ -77,6 +77,7 @@ Leetcode solutions
 | [0772-basic-calculator-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0772-basic-calculator-iii/) | Hard |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
 | [1265-print-immutable-linked-list-in-reverse](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1265-print-immutable-linked-list-in-reverse/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
@@ -210,6 +211,7 @@ Leetcode solutions
 | [2078-two-furthest-houses-with-different-colors](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -835,6 +837,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Kosaraju's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
