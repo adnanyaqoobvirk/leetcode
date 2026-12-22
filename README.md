@@ -113,6 +113,7 @@ Leetcode solutions
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0348-design-tic-tac-toe](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0348-design-tic-tac-toe/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0723-candy-crush](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0723-candy-crush/) | Medium |
 | [0755-pour-water](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0755-pour-water/) | Medium |
@@ -147,6 +148,7 @@ Leetcode solutions
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0317-shortest-distance-from-all-buildings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0317-shortest-distance-from-all-buildings/) | Hard |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
+| [0348-design-tic-tac-toe](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0348-design-tic-tac-toe/) | Medium |
 | [0396-rotate-function](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0396-rotate-function/) | Medium |
 | [0422-valid-word-square](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0422-valid-word-square/) | Easy |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
@@ -293,6 +295,7 @@ Leetcode solutions
 | [0286-walls-and-gates](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0286-walls-and-gates/) | Medium |
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0317-shortest-distance-from-all-buildings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0317-shortest-distance-from-all-buildings/) | Hard |
+| [0348-design-tic-tac-toe](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0348-design-tic-tac-toe/) | Medium |
 | [0422-valid-word-square](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0422-valid-word-square/) | Easy |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
@@ -347,6 +350,7 @@ Leetcode solutions
 | [0311-sparse-matrix-multiplication](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
+| [0348-design-tic-tac-toe](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0348-design-tic-tac-toe/) | Medium |
 | [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
@@ -503,6 +507,7 @@ Leetcode solutions
 | ------- | ------- |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
+| [0348-design-tic-tac-toe](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0348-design-tic-tac-toe/) | Medium |
 | [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
