@@ -57,6 +57,7 @@ Leetcode solutions
 | [3120-count-the-number-of-special-characters-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3474-lexicographically-smallest-generated-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -99,6 +100,7 @@ Leetcode solutions
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3085-minimum-deletions-to-make-string-k-special/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | [3474-lexicographically-smallest-generated-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Recursion
@@ -387,6 +389,7 @@ Leetcode solutions
 | [3120-count-the-number-of-special-characters-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3488-closest-equal-element-queries](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3488-closest-equal-element-queries/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3548-equal-sum-grid-partition-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
@@ -543,6 +546,7 @@ Leetcode solutions
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3085-minimum-deletions-to-make-string-k-special/) | Medium |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3731-find-missing-elements](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3731-find-missing-elements/) | Easy |
@@ -708,6 +712,7 @@ Leetcode solutions
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [2833-furthest-point-from-origin](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3085-minimum-deletions-to-make-string-k-special/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
