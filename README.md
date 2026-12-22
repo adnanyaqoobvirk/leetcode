@@ -159,6 +159,7 @@ Leetcode solutions
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0624-maximum-distance-in-arrays/) | Medium |
+| [0644-maximum-average-subarray-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0644-maximum-average-subarray-ii/) | Hard |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
 | [0723-candy-crush](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0723-candy-crush/) | Medium |
 | [0734-sentence-similarity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0734-sentence-similarity/) | Easy |
@@ -436,6 +437,7 @@ Leetcode solutions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
+| [0644-maximum-average-subarray-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0644-maximum-average-subarray-ii/) | Hard |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
 | [1060-missing-element-in-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1060-missing-element-in-sorted-array/) | Medium |
 | [1150-check-if-a-number-is-majority-element-in-a-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1150-check-if-a-number-is-majority-element-in-a-sorted-array/) | Easy |
@@ -544,6 +546,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
+| [0644-maximum-average-subarray-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0644-maximum-average-subarray-ii/) | Hard |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1871-jump-game-vii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1871-jump-game-vii/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
