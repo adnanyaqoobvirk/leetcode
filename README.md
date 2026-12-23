@@ -12,6 +12,7 @@ Leetcode solutions
 | [0249-group-shifted-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0249-group-shifted-strings/) | Medium |
 | [0266-palindrome-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0266-palindrome-permutation/) | Easy |
 | [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
+| [0271-encode-and-decode-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0271-encode-and-decode-strings/) | Medium |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
 | [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
@@ -145,6 +146,7 @@ Leetcode solutions
 | [0253-meeting-rooms-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
 | [0269-alien-dictionary](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0269-alien-dictionary/) | Hard |
+| [0271-encode-and-decode-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0271-encode-and-decode-strings/) | Medium |
 | [0280-wiggle-sort](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0280-wiggle-sort/) | Medium |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
 | [0286-walls-and-gates](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0286-walls-and-gates/) | Medium |
@@ -513,6 +515,7 @@ Leetcode solutions
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0271-encode-and-decode-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0271-encode-and-decode-strings/) | Medium |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
 | [0346-moving-average-from-data-stream](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0346-moving-average-from-data-stream/) | Easy |
 | [0348-design-tic-tac-toe](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0348-design-tic-tac-toe/) | Medium |
