@@ -18,6 +18,7 @@ Leetcode solutions
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
+| [0604-design-compressed-string-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0604-design-compressed-string-iterator/) | Easy |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0657-robot-return-to-origin](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
@@ -163,6 +164,7 @@ Leetcode solutions
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
+| [0604-design-compressed-string-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0604-design-compressed-string-iterator/) | Easy |
 | [0616-add-bold-tag-in-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0616-add-bold-tag-in-string/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [0644-maximum-average-subarray-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0644-maximum-average-subarray-ii/) | Hard |
@@ -516,6 +518,7 @@ Leetcode solutions
 | [0348-design-tic-tac-toe](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0348-design-tic-tac-toe/) | Medium |
 | [0353-design-snake-game](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0353-design-snake-game/) | Medium |
 | [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
+| [0604-design-compressed-string-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0604-design-compressed-string-iterator/) | Easy |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 | [1622-fancy-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1622-fancy-sequence/) | Hard |
@@ -664,6 +667,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0281-zigzag-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0281-zigzag-iterator/) | Medium |
+| [0604-design-compressed-string-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0604-design-compressed-string-iterator/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
