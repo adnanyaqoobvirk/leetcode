@@ -411,6 +411,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0266-palindrome-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0266-palindrome-permutation/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1506-find-root-of-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1506-find-root-of-n-ary-tree/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -423,6 +424,7 @@ Leetcode solutions
 | [0369-plus-one-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0369-plus-one-linked-list/) | Medium |
 | [0396-rotate-function](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0396-rotate-function/) | Medium |
 | [0486-predict-the-winner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0486-predict-the-winner/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0772-basic-calculator-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0772-basic-calculator-iii/) | Hard |
 | [0788-rotated-digits](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0788-rotated-digits/) | Medium |
 | [0877-stone-game](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0877-stone-game/) | Medium |
@@ -638,6 +640,7 @@ Leetcode solutions
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
 | [1120-maximum-average-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1120-maximum-average-subtree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -707,6 +710,7 @@ Leetcode solutions
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0694-number-of-distinct-islands](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0694-number-of-distinct-islands/) | Medium |
 | [1197-minimum-knight-moves](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1197-minimum-knight-moves/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
