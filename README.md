@@ -380,6 +380,7 @@ Leetcode solutions
 | [1165-single-row-keyboard](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1165-single-row-keyboard/) | Easy |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1198-find-smallest-common-element-in-all-rows/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1244-design-a-leaderboard](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1244-design-a-leaderboard/) | Medium |
 | [1257-smallest-common-region](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1257-smallest-common-region/) | Medium |
 | [1426-counting-elements](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1426-counting-elements/) | Easy |
 | [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
@@ -534,6 +535,7 @@ Leetcode solutions
 | [0604-design-compressed-string-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0604-design-compressed-string-iterator/) | Easy |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
 | [0716-max-stack](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0716-max-stack/) | Hard |
+| [1244-design-a-leaderboard](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1244-design-a-leaderboard/) | Medium |
 | [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 | [1622-fancy-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1622-fancy-sequence/) | Hard |
 | [2069-walking-robot-simulation-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2069-walking-robot-simulation-ii/) | Medium |
@@ -557,6 +559,7 @@ Leetcode solutions
 | [1086-high-five](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1086-high-five/) | Easy |
 | [1133-largest-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1133-largest-unique-number/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1244-design-a-leaderboard](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1244-design-a-leaderboard/) | Medium |
 | [1340-jump-game-v](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1340-jump-game-v/) | Hard |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
