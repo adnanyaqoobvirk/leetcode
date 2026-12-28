@@ -78,6 +78,7 @@ Leetcode solutions
 | [0272-closest-binary-search-tree-value-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0272-closest-binary-search-tree-value-ii/) | Hard |
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
+| [0716-max-stack](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0716-max-stack/) | Hard |
 | [0772-basic-calculator-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0772-basic-calculator-iii/) | Hard |
 | [1214-two-sum-bsts](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1214-two-sum-bsts/) | Medium |
 | [1265-print-immutable-linked-list-in-reverse](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1265-print-immutable-linked-list-in-reverse/) | Medium |
@@ -532,6 +533,7 @@ Leetcode solutions
 | [0588-design-in-memory-file-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0604-design-compressed-string-iterator](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0604-design-compressed-string-iterator/) | Easy |
 | [0642-design-search-autocomplete-system](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0642-design-search-autocomplete-system/) | Hard |
+| [0716-max-stack](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0716-max-stack/) | Hard |
 | [1429-first-unique-number](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1429-first-unique-number/) | Medium |
 | [1622-fancy-sequence](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1622-fancy-sequence/) | Hard |
 | [2069-walking-robot-simulation-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2069-walking-robot-simulation-ii/) | Medium |
@@ -754,6 +756,7 @@ Leetcode solutions
 | [0061-rotate-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0061-rotate-list/) | Medium |
 | [0369-plus-one-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0369-plus-one-linked-list/) | Medium |
 | [0708-insert-into-a-sorted-circular-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0708-insert-into-a-sorted-circular-linked-list/) | Medium |
+| [0716-max-stack](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0716-max-stack/) | Hard |
 | [1265-print-immutable-linked-list-in-reverse](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1265-print-immutable-linked-list-in-reverse/) | Medium |
 | [1474-delete-n-nodes-after-m-nodes-of-a-linked-list](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1474-delete-n-nodes-after-m-nodes-of-a-linked-list/) | Easy |
 ## Number Theory
@@ -921,4 +924,12 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0319-bulb-switcher/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0716-max-stack](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0716-max-stack/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0716-max-stack](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0716-max-stack/) | Hard |
 <!---LeetCode Topics End-->
