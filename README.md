@@ -272,6 +272,7 @@ Leetcode solutions
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -592,6 +593,7 @@ Leetcode solutions
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3546-equal-sum-grid-partition-i](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3548-equal-sum-grid-partition-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
