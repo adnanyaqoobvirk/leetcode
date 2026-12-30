@@ -15,6 +15,7 @@ Leetcode solutions
 | [0271-encode-and-decode-strings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0271-encode-and-decode-strings/) | Medium |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
 | [0358-rearrange-string-k-distance-apart](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0358-rearrange-string-k-distance-apart/) | Hard |
+| [0428-serialize-and-deserialize-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0428-serialize-and-deserialize-n-ary-tree/) | Hard |
 | [0439-ternary-expression-parser](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0439-ternary-expression-parser/) | Medium |
 | [0484-find-permutation](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0484-find-permutation/) | Medium |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
@@ -644,6 +645,7 @@ Leetcode solutions
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
+| [0428-serialize-and-deserialize-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0428-serialize-and-deserialize-n-ary-tree/) | Hard |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
@@ -700,6 +702,7 @@ Leetcode solutions
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0333-largest-bst-subtree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0333-largest-bst-subtree/) | Medium |
 | [0366-find-leaves-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0366-find-leaves-of-binary-tree/) | Medium |
+| [0428-serialize-and-deserialize-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0428-serialize-and-deserialize-n-ary-tree/) | Hard |
 | [0545-boundary-of-binary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0545-boundary-of-binary-tree/) | Medium |
 | [0549-binary-tree-longest-consecutive-sequence-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0549-binary-tree-longest-consecutive-sequence-ii/) | Medium |
 | [0582-kill-process](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0582-kill-process/) | Medium |
@@ -717,6 +720,7 @@ Leetcode solutions
 | [0314-binary-tree-vertical-order-traversal](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0317-shortest-distance-from-all-buildings](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0317-shortest-distance-from-all-buildings/) | Hard |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
+| [0428-serialize-and-deserialize-n-ary-tree](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0428-serialize-and-deserialize-n-ary-tree/) | Hard |
 | [0490-the-maze](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0490-the-maze/) | Medium |
 | [0499-the-maze-iii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0499-the-maze-iii/) | Hard |
 | [0505-the-maze-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0505-the-maze-ii/) | Medium |
