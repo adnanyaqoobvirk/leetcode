@@ -503,6 +503,7 @@ Leetcode solutions
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
 | [1136-parallel-courses](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1136-parallel-courses/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/adnanyaqoobvirk/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/adnanyaqoobvirk/leetcode/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
