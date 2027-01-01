@@ -464,6 +464,7 @@ Leetcode solutions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0270-closest-binary-search-tree-value](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0270-closest-binary-search-tree-value/) | Easy |
+| [0278-first-bad-version](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [0644-maximum-average-subarray-ii](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0644-maximum-average-subarray-ii/) | Hard |
 | [1055-shortest-way-to-form-string](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1055-shortest-way-to-form-string/) | Medium |
 | [1060-missing-element-in-sorted-array](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1060-missing-element-in-sorted-array/) | Medium |
@@ -778,6 +779,7 @@ Leetcode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0277-find-the-celebrity](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0277-find-the-celebrity/) | Medium |
+| [0278-first-bad-version](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [0489-robot-room-cleaner](https://github.com/adnanyaqoobvirk/leetcode/tree/main/0489-robot-room-cleaner/) | Hard |
 | [1236-web-crawler](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1236-web-crawler/) | Medium |
 | [1533-find-the-index-of-the-large-integer](https://github.com/adnanyaqoobvirk/leetcode/tree/main/1533-find-the-index-of-the-large-integer/) | Medium |
